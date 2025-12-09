@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drag Game</title>
+
+  <!-- Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+    crossorigin="anonymous">
+
+  <!-- Your custom Sparkly Unicorn theme -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!--Font-->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <a class="navbar-brand" href="#">Unicorn Fart Drag Game</a>
+        </nav>
+    </header>
+
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">✨ Drag the Sparkly Unicorn to Earn Fart Points! 💨</h1>
+
+        <p class="text-center lead">
+            Move the Sparkly Unicorn around the play area to increase your Fart Points.  
+            <br>Different zones may give <strong>more points</strong></p>
+
+        <div class="row mt-4">
+            <!-- Game Area -->
+            <div class="col-xl-8 mb-4">
+                <div id="containment-wrapper">
+                <img id="sparkly-unicorn-pic"
+                style="height: 300px; width:auto;"
+                src="imgs/Sparkly-Unicorn-Farting.png"
+                alt="Sparkly Unicorn that's Farting mid-air">
+
+            <!-- Sparkles with positions -->
+                <div class="sparkle" style="top:50px; left:80px;"></div>
+            </div>
+            </div>
+
+            <!-- Score Panel -->
+            <div class="col-sm-4">
+                <div class="score-box">
+                    <h3 class="text-center">Fart Points</h3>
+                    <h1 id="score-display" class="text-center text-primary">0</h1>
+
+                    <hr>
+
+                    <h5>Progress</h5>
+                    <div class="progress mb-3">
+                        <div id="score-progress"
+                        class="progress-bar"
+                        role="progressbar"
+                        style="width: 0%;">
+                        </div>
+                    </div>
+                <div class="alert alert-info mt-3" id="status-message">
+                        Drag the Unicorn to begin!
+                    </div>
+
+                    <p class="small text-muted mt-4">
+                        Tip: Try dragging the Sparkly Unicorn near the edges. Something special might happen...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- jQuery UI -->
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Your custom script -->
+<script src="scripts/script.js"></script>
+
+<!-- Fart sounds -->
+  <audio id="fart1" src="sounds/fart1.mp3" preload="auto"></audio>
+  <audio id="fart2" src="sounds/fart2.mp3" preload="auto"></audio>
+  <audio id="fart3" src="sounds/fart3.mp3" preload="auto"></audio>
+
+  <!-- Rotten Egg special sound -->
+  <audio id="rottenEggSound" src="sounds/rottenEgg.mp3" preload="auto"></audio>
+</div>
+
+<footer class="unicorn-footer" aria-label="Site credits">
+  <span class="unicorn-icon" aria-hidden="true">🦄</span>
+  <span class="unicorn-text">Created by Claire Whitney</span>
+</footer>
+</body>
+</html>
